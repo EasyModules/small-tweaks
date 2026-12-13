@@ -2,7 +2,7 @@
 
 All notable changes to **SmallTweaks** will be documented in this file.
 
-## [Unreleased]
+## [1.0.1] - 2026-12-13
 
 ### Changed
 - The README now explains installation, lists the tested Foundry and D&D 5e versions, and links to the issue tracker.
