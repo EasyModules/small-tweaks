@@ -2,6 +2,12 @@
 
 All notable changes to **SmallTweaks** will be documented in this file.
 
+## [1.0.2] - 2026-12-13
+
+### Documentation
+- Clarified that SmallTweaks requires no additional modules. Health Estimate is mentioned only for protected Item Piles tokens.
+- Matched the bundled README and changelog to the public documentation. No changes to module behavior.
+
 ## [1.0.1] - 2026-12-13
 
 ### Changed
