@@ -4,6 +4,10 @@ Lightweight, standalone quality-of-life tweaks for **Foundry VTT v14**.
 
 No additional modules are required.
 
+## AI Disclosure
+
+This module was developed with assistance from AI coding tools, including OpenAI Codex and Neon 4. That assistance included writing code, debugging, and drafting technical documentation. The maintainer directs development and is responsible for releases and ongoing maintenance.
+
 ## Installation
 
 1. In Foundry's Setup screen, open **Add-on Modules → Install Module**.
