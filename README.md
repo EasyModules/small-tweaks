@@ -2,7 +2,7 @@
 
 Lightweight, standalone quality-of-life tweaks for **Foundry VTT v14**.
 
-SmallTweaks has no required add-on modules. Item Piles, Health Estimate, and libWrapper integrations are optional.
+No additional modules are required.
 
 ## Installation
 
@@ -41,7 +41,8 @@ Previous versions and their files are available on the [Releases page](https://g
 - **Item Piles QoL** *(World / GM — activates automatically when `item-piles` is enabled)*
   - Displays a clean floating hover button (`OPEN` / `LOOT` / `SHOP` or custom text) beneath Item Pile tokens, respecting Item Piles' native interaction distance and container lock/open rules.
   - Includes a per-token GM label override button in the Token HUD.
-  - Protects inanimate piles (regular piles, containers, vaults) from HP changes, Active Effects, Combat Tracker entries, and player-facing Health Estimate bars, while never interfering with Merchants.
+  - Protects inanimate piles (regular piles, containers, vaults) from HP changes, Active Effects, and Combat Tracker entries. Merchants are unaffected.
+  - If Health Estimate is active, this protection also hides its health indicator from players on protected loot tokens. The SmallTweaks combat health bar does not require Health Estimate.
 
 ---
 
@@ -67,7 +68,6 @@ game.smallTweaks.openConfiguration();
 
 - **Foundry VTT v14**, tested on build `14.368` with D&D 5e `6.1.1`.
 - The combat health bar and condition-icon tweaks use D&D 5e data. Test any system-specific tweak with your game system before relying on it at the table.
-- Optional integrations include Item Piles (`item-piles`), Health Estimate (`healthEstimate`), and libWrapper (`lib-wrapper`).
 - Available in English (`en`) and Brazilian Portuguese (`pt-BR`).
 
 ## Support and release notes
